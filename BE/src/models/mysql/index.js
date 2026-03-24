@@ -16,6 +16,7 @@ const setupAssociations = () => {
 
   // User associations
   User.belongsTo(Tenant, { foreignKey: 'tenant_id', as: 'tenant' });
+  User.hasMany(UserWorkspace, { foreignKey: 'user_id', as: 'userWorkspaces' });
   User.belongsToMany(Workspace, {
     through: UserWorkspace,
     foreignKey: 'user_id',

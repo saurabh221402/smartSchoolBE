@@ -24,7 +24,10 @@ router.get('/', (req, res) => {
     },
     endpoints: {
       auth: '/api/v1/auth/login',
-      config: '/api/v1/config/sidebar',
+      config: {
+        sidebar: '/api/v1/config/sidebar',
+        workspace: '/api/v1/config/workspace?tenant_id=1',
+      },
     },
   });
 });
