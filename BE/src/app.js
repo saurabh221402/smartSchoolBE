@@ -3,12 +3,12 @@ const helmet = require('helmet');
 const cors = require('cors');
 const compression = require('compression');
 const morgan = require('morgan');
-const config = require('./config/config');
-const logger = require('./utils/logger');
-const { errorHandler, notFound } = require('./middlewares/errorMiddleware');
-const rateLimitMiddleware = require('./middlewares/rateLimitMiddleware');
+const config = require('./common/config/config');
+const logger = require('./common/utils/logger');
+const { errorHandler, notFound } = require('./common/middlewares/errorMiddleware');
+const rateLimitMiddleware = require('./common/middlewares/rateLimitMiddleware');
 
-// Import routes
+// Import routes (aggregated from feature modules)
 const routes = require('./routes');
 
 // Create Express app

@@ -1,5 +1,5 @@
 const bcrypt = require('bcryptjs');
-const { sequelize, Tenant, User, Workspace, Role, Permission, UserWorkspace } = require('../src/models/mysql');
+const { sequelize, Tenant, User, Workspace, Role, Permission, UserWorkspace } = require('../src/common/models/mysql');
 
 /**
  * Seed database with test data

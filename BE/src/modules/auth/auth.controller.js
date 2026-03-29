@@ -1,6 +1,6 @@
-const asyncHandler = require('../utils/asyncHandler');
-const ApiResponse = require('../utils/ApiResponse');
-const authService = require('../services/authService');
+const asyncHandler = require('../../common/utils/asyncHandler');
+const ApiResponse = require('../../common/utils/ApiResponse');
+const authService = require('./auth.service');
 
 /**
  * @desc    Login user (MySQL)

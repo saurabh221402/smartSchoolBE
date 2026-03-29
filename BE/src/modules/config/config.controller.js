@@ -1,6 +1,6 @@
-const asyncHandler = require('../utils/asyncHandler');
-const ApiResponse = require('../utils/ApiResponse');
-const configService = require('../services/configService');
+const asyncHandler = require('../../common/utils/asyncHandler');
+const ApiResponse = require('../../common/utils/ApiResponse');
+const configService = require('./config.service');
 
 /**
  * @desc    Get sidebar navigation configuration

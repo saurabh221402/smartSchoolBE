@@ -6,9 +6,6 @@ const connectDB = async () => {
   try {
     const conn = await mongoose.connect(config.mongodb.uri, {
       dbName: config.mongodb.dbName,
-      // These options are now default in Mongoose 6+
-      // useNewUrlParser: true,
-      // useUnifiedTopology: true,
     });
 
     logger.info(`MongoDB Connected: ${conn.connection.host}`);

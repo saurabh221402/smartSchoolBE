@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const configController = require('../controllers/configController');
+const configController = require('./config.controller');
 
 // Public route - Get sidebar configuration
 router.get('/sidebar', configController.getSidebarConfig);

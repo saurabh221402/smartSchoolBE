@@ -1,7 +1,7 @@
-const asyncHandler = require('../utils/asyncHandler');
-const ApiResponse = require('../utils/ApiResponse');
-const ApiError = require('../utils/ApiError');
-const userService = require('../services/userService');
+const asyncHandler = require('../../common/utils/asyncHandler');
+const ApiResponse = require('../../common/utils/ApiResponse');
+const ApiError = require('../../common/utils/ApiError');
+const userService = require('./user.service');
 
 const parseUserIdParam = (id) => {
   const userId = parseInt(String(id), 10);

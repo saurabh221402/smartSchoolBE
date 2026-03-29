@@ -1,12 +1,12 @@
 const express = require('express');
 const router = express.Router();
 
-// Import route modules
-const configRoutes = require('./configRoutes');
-const authRoutes = require('./authRoutes');
-const userRoutes = require('./userRoutes');
+// Import module routes
+const authRoutes = require('../modules/auth/auth.routes');
+const configRoutes = require('../modules/config/config.routes');
+const userRoutes = require('../modules/user/user.routes');
 
-// Define routes
+// Define routes — identical path prefixes to preserve API contracts
 router.use('/auth', authRoutes);
 router.use('/config', configRoutes);
 router.use('/users', userRoutes);

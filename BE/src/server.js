@@ -1,8 +1,8 @@
 const app = require('./app');
-const config = require('./config/config');
-const logger = require('./utils/logger');
-const connectDB = require('./config/database');
-const { connectMySQL } = require('./config/mysqlDatabase');
+const config = require('./common/config/config');
+const logger = require('./common/utils/logger');
+const connectDB = require('./common/config/database');
+const { connectMySQL } = require('./common/config/mysqlDatabase');
 
 // Handle uncaught exceptions
 process.on('uncaughtException', (err) => {

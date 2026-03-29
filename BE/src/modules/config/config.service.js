@@ -1,6 +1,6 @@
-const Navigation = require('../models/mongodb/Navigation');
-const { Workspace, Role } = require('../models/mysql');
-const ApiError = require('../utils/ApiError');
+const Navigation = require('./config.model');
+const { Workspace, Role } = require('../../common/models/mysql');
+const ApiError = require('../../common/utils/ApiError');
 const mongoose = require('mongoose');
 
 /**

@@ -1,7 +1,7 @@
 
 const bcrypt = require('bcryptjs');
-const { sequelize, User, Workspace, Role, UserWorkspace } = require('../models/mysql');
-const ApiError = require('../utils/ApiError');
+const { sequelize, User, Workspace, Role, UserWorkspace } = require('../../common/models/mysql');
+const ApiError = require('../../common/utils/ApiError');
 const { Op } = require('sequelize');
 
 /** Escape `%`, `_`, `\` for SQL LIKE (MySQL default escape `\`) */

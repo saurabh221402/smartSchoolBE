@@ -1,9 +1,9 @@
 const express = require('express');
 const router = express.Router();
-const userController = require('../controllers/userController');
-const { createUserValidator, updateUserValidator } = require('../validators/userValidator');
-const validate = require('../middlewares/validationMiddleware');
-const { protect } = require('../middlewares/authMiddleware');
+const userController = require('./user.controller');
+const { createUserValidator, updateUserValidator } = require('./user.validator');
+const validate = require('../../common/middlewares/validationMiddleware');
+const { protect } = require('../../common/middlewares/authMiddleware');
 
 router.use(protect);
 

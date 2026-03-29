@@ -1,7 +1,7 @@
 const jwt = require('jsonwebtoken');
-const { User, Workspace, Role, UserWorkspace } = require('../models/mysql');
-const ApiError = require('../utils/ApiError');
-const config = require('../config/config');
+const { User, Workspace, Role, UserWorkspace } = require('../../common/models/mysql');
+const ApiError = require('../../common/utils/ApiError');
+const config = require('../../common/config/config');
 const { Op } = require('sequelize');
 const bcrypt = require('bcryptjs/dist/bcrypt');
 
